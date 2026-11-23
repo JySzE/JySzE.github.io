@@ -25,6 +25,11 @@
       "name": "TBO.py",
       "description": " Total Bloat Obliteration review & remove unwanted MKV audio & subtitle tracks.",
       "path": "library/TBO.py"
+    },
+    {
+      "name": "EIA-608 Scanner & Remover.py",
+      "description": "Scan MKV folders for EIA-608 captions with mpv, then optionally remove SEI type 6 with FFmpeg.",
+      "path": "library/eia608_scan.py"
     }
   ]
 }
