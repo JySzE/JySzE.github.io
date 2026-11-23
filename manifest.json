@@ -28,7 +28,7 @@
     },
     {
       "name": "EIA-608 Scanner & Remover.py",
-      "description": "Scan MKV folders for EIA-608 captions with mpv, then optionally remove SEI type 6 with FFmpeg.",
+      "description": "Scan MKV folders for EIA-608 captions with mpv, then optionally remove them.",
       "path": "library/eia608_scan.py"
     }
   ]
